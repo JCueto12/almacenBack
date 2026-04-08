@@ -13,7 +13,7 @@ public record ProductoRequest(
         @Size(min = 5, max = 30, message = "El nombre debe tener entre 5 y 30 caracteres")
         String nombre,
 
-        @NotBlank(message = "LA categoria es requerida")
+        @NotBlank(message = "La categoria es requerida")
         String categoria,
 
         @NotNull(message = "El precio es requerido")
